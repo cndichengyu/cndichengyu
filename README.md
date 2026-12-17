@@ -1,14 +1,17 @@
+<a href="https://cndichengyu.github.io">
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="./assets/header-handdrawn-dark.png">
 <source media="(prefers-color-scheme: light)" srcset="./assets/header-handdrawn-light.png">
 <img src="./assets/header-handdrawn-light.png" alt="DI CHENGYU: Code, learn, build. 手绘个人主页横幅" width="100%">
 </picture>
+</a>
 
 <p align="center">
 <i>于繁华处看见世界，于孤独中寻找自己。</i>
 </p>
 
 <p align="center">
+<a href="https://cndichengyu.github.io"><b>个人主页</b></a> &nbsp;·&nbsp;
 <a href="#项目">项目</a> &nbsp;·&nbsp;
 <a href="#技术栈">技术栈</a> &nbsp;·&nbsp;
 <a href="#github-动态">GitHub 动态</a> &nbsp;·&nbsp;
@@ -100,6 +103,8 @@ Languages count public non-fork repositories by primary language, not code volum
 ---
 
 <p align="center">
+<a href="https://cndichengyu.github.io"><img src="https://img.shields.io/badge/%E4%B8%BB%E9%A1%B5-cndichengyu.github.io-555?style=flat-square&logo=githubpages&logoColor=white" alt="个人主页: cndichengyu.github.io"></a>
+<a href="https://space.bilibili.com/1725103350"><img src="https://img.shields.io/badge/BiliBili-1725103350-555?style=flat-square&logo=bilibili&logoColor=white" alt="BiliBili"></a>
 <a href="mailto:cndichengyu@163.com"><img src="https://img.shields.io/badge/Email-cndichengyu%40163.com-555?style=flat-square&logo=maildotru&logoColor=white" alt="Email: cndichengyu@163.com"></a>
 <br><br>
 <sub>Keep learning. Keep building.</sub>
